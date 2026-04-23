@@ -1,3 +1,116 @@
+# Candidate Review Dashboard
+
+## Overview
+
+A production-style hiring dashboard designed to help recruiters efficiently evaluate, prioritize, and shortlist candidates based on multiple performance metrics.
+
+This tool simulates a real-world internal recruitment system handling 100+ applicants with dynamic scoring and evaluation workflows.
+
+---
+
+## Features
+
+### Candidate Management
+
+* View candidates in a structured table
+* Search by name
+* Filter by:
+
+  * Assignment score
+  * Video score
+  * ATS score
+  * Review status (Reviewed / Pending)
+
+### Smart Priority Engine
+
+* Weighted scoring system:
+
+  * Assignment: 30%
+  * Video: 25%
+  * ATS: 20%
+  * GitHub: 15%
+  * Communication: 10%
+* Auto assigns:
+
+  * P0 → Interview immediately
+  * P1 → Strong shortlist
+  * P2 → Review later
+  * P3 → Reject
+* Updates **live** when scores change
+
+### Candidate Detail Drawer
+
+* Full candidate breakdown
+* Interactive evaluation panels
+
+### Evaluation System
+
+#### Assignment Evaluation:
+
+* UI Quality
+* Component Structure
+* State Handling
+* Edge Case Handling
+* Accessibility
+
+#### Video Evaluation:
+
+* Clarity
+* Confidence
+* Architecture Explanation
+* Tradeoff Reasoning
+* Communication
+* Timestamp notes
+
+### Dashboard Summary
+
+* Total candidates
+* Reviewed candidates
+* Shortlisted candidates
+* Pending candidates
+
+### Comparison Mode
+
+* Compare 2–3 candidates side-by-side
+
+
+
+## Tech Stack
+
+* React (Vite)
+* Tailwind CSS
+* JavaScript (ES6)
+* Functional Components + Hooks
+
+
+
+## Setup Instructions
+
+```bash
+npm install
+npm run dev
+```
+
+
+
+## Key Highlights
+
+* Real-time priority recalculation
+* Optimized rendering using `useMemo`
+* Clean, scalable component architecture
+* Product-focused UI/UX design
+
+
+
+## Future Improvements
+
+* Backend integration
+* Authentication system
+* Persistent data storage
+* Advanced analytics
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
